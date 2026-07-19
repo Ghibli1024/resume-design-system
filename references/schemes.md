@@ -1,35 +1,47 @@
-# Built-in Schemes
+# Built-in Themes
 
-## 方案1: Poster Background Edition
+Use these themes as design intent, not fixed templates. The user's content remains the source of truth.
 
-Formerly scheme 0. This is 方案3 plus an AI-generated narrative background.
+## 主题1: Minimalist General Edition
 
-- Best for: users who want a memorable visual resume or collectible personal resume image.
-- Requires: a user portrait/reference image.
-- Layout: mostly single-column and content-first, with the background placed so it does not compete with text.
-- Background: theme should be generated from the user's identity, target role, resume content, school/company/project context, and visual preference.
-- Guardrails: no hard image boundary, no overlap with the resume portrait, no loss of text contrast, no central background subject blocking the content column.
+Clean white resume for broad, practical delivery.
 
-## 方案2: Black-and-White Archive Edition
+- Best for: general HR submission, printed resumes, content-heavy profiles, and situations where compatibility matters more than decoration.
+- Layout: A4 single page, generous header, single-column flow, horizontal section rules, aligned role/date rows.
+- Tone: restrained, modern, readable, low-risk.
+- Guardrails: keep font size readable, avoid cards unless needed, keep left/right page margins stable, and do not let header spacing consume too much vertical space.
 
-Formerly scheme 1.
+## 主题2: Narrative Background Poster Edition
 
-- Best for: conservative, official, document-forward resumes.
-- Layout: strong borders, aligned cards, compact two-column blocks where useful.
-- Tone: formal, structured, HR-friendly.
-- Guardrails: left/right blocks should align in height when paired; avoid uneven boxes and excessive whitespace.
+Visual resume with a story-driven background.
 
-## 方案3: Minimal Single-Column Edition
+- Best for: portfolio-facing delivery, creative roles, personal brand presentation, and PDF/PNG sharing.
+- Requires: a portrait/reference image or a clear visual direction.
+- Layout: based on 主题1 content structure, with background art placed behind or around text.
+- Background: generated or selected from the user's identity, target role, resume content, school/company/project context, and aesthetic preference.
+- Guardrails: no hard image boundary, no overlap with the resume portrait, no loss of text contrast, and no central background subject blocking dense text.
+- DOCX note: do not force full-page background art into Word if it makes text dark, uneditable, or unstable. Use a simplified warm paper tone for editable DOCX when necessary.
 
-Formerly scheme 2.
+## 主题3: Structured Black-Label Archive Edition
 
-- Best for: information-dense resumes where readability and printing matter most.
-- Layout: one-page professional resume, clean header, horizontal section rules, compact rows.
-- Tone: restrained, modern, content-first.
-- Guardrails: combine short sections when needed; keep top/bottom margins visually centered.
+Hard-edged document style with black section labels and table rhythm.
 
-## Current Numbering
+- Best for: formal applications, official-looking resumes, structured experience lists, and resumes where hierarchy needs to feel decisive.
+- Layout: strong outer border, black section bars, table-like rows, compact content blocks, visible role/date cells.
+- Tone: rigorous, archival, administrative, clear.
+- Guardrails: prevent small role/date labels from clipping, avoid excessive tiny boxes, keep label baselines center-aligned, and balance empty space inside bordered sections.
 
-- `方案1` = old `方案0`
-- `方案2` = old `方案1`
-- `方案3` = old `方案2`
+## 主题4: Refined Black-And-White Dossier Edition
+
+Premium monochrome dossier style, more editorial than 主题3.
+
+- Best for: polished formal delivery, design-aware but conservative presentation, and resumes that need both structure and visual taste.
+- Layout: black-and-white archive frame, balanced panels, compact two-column blocks where useful, strong alignment, restrained tags or dividers.
+- Tone: professional, composed, dossier-like, high-control.
+- Guardrails: do not create awkward small boxes beside content; keep paired cards visually centered; avoid large dead space under short panels; keep portrait in color unless the user asks otherwise.
+
+## Legacy Mapping
+
+- Old `方案1` / poster-background edition now maps to `主题2`.
+- Old `方案2` / black-and-white archive edition now splits into `主题3` and `主题4`.
+- Old `方案3` / minimalist single-column edition now maps to `主题1`.
